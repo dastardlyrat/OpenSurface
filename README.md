@@ -17,6 +17,16 @@
 
 </div>
 
+> **Please support ReShade authors who design, write and troubleshoot their shaders without AI assistance or AI orchestration.**
+>
+> AI has helped me with my shader research and with this note. I’m building a personal, ad hoc theory of shader design by troubleshooting one implementation choice at a time.
+>
+> What changes if I move Lazara from just before detail capture to just after it? The order determines whether the color change affects the detail saved for later. [Try both orders](#a-practical-pipeline).
+
+**Try these TOO…** [Clarity](https://github.com/BlueSkyDefender/AstrayFX/blob/master/Shaders/Clarity.fx) by Ioxa (my favorite effect) · [SweetFX](https://github.com/CeeJayDK/SweetFX) by CeeJay.dk · [qUINT](https://github.com/martymcmodding/qUINT) by Marty McFly (Pascal Gilcher) · [Depth3D](https://github.com/BlueSkyDefender/Depth3D) by BlueSkyDefender · [Azen](https://github.com/Zenteon/Azen) by Zenteon
+
+I recommend these effects for what they do. Each author speaks for their own development process.
+
 <p align="center">
   <img src="Camera%20Obscura/Lazara%20Color%20Revival/docs/images/lazara-color-revival-comparison.png" width="100%" alt="Split-screen Lazara Color Revival comparison">
 </p>
